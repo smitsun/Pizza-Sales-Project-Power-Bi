@@ -7,12 +7,12 @@
   
   <!-- Primary Meta Tags -->
   <meta name="title" content="Pizza Sales Dashboard | Interactive Power BI Report">
-  <meta name="description" content="Live interactive web dashboard for the Pizza Sales Power BI Project by Smit Sunesara. Open anywhere on any device to view revenue, trends, categories, and top/bottom sellers.">
+  <meta name="description" content="Explore pizza revenue, order trends, and product rankings.">
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pizza Sales Dashboard | Live Power BI Report">
-  <meta property="og:description" content="Explore pizza sales performance, daily/monthly ordering trends, size & category distribution, and best/worst performing pizzas.">
+  <meta property="og:description" content="View pizza sales by date, size, and category.">
   <meta property="og:image" content="assets/images/pizza-slice.png">
 
   <!-- Favicon -->
@@ -208,13 +208,13 @@
             <div class="insight-item">
               <span class="insight-label">📅 Days</span>
               <p class="insight-desc" id="insightBusiestDays">
-                Orders are highest on <b>Weekends</b>, Friday/Saturday evenings.
+                Orders peak on <b>Friday and Saturday evenings</b>.
               </p>
             </div>
             <div class="insight-item">
               <span class="insight-label">📊 Monthly</span>
               <p class="insight-desc" id="insightBusiestMonth">
-                There are maximum orders from month of <b>July and January</b>.
+                <b>July and January</b> had the most orders.
               </p>
             </div>
           </div>
@@ -224,13 +224,13 @@
             <div class="insight-item">
               <span class="insight-label">🍕 Category</span>
               <p class="insight-desc" id="insightCatPerf">
-                <b>Classic Category</b> contributes to maximum sales & total orders.
+                <b>Classic</b> leads category revenue.
               </p>
             </div>
             <div class="insight-item">
               <span class="insight-label">📐 Size</span>
               <p class="insight-desc" id="insightSizePerf">
-                <b>Large size pizza</b> contributes to maximum sales.
+                <b>Large pizzas</b> bring in the most revenue.
               </p>
             </div>
           </div>
@@ -253,7 +253,7 @@
           <div class="home-charts-top">
             <div class="chart-box">
               <div class="chart-header">
-                <span class="chart-title">Daily Trend for Total Orders</span>
+                <span class="chart-title">Orders by weekday</span>
                 <span class="chart-badge">Sunday - Saturday</span>
               </div>
               <div class="chart-body">
@@ -263,7 +263,7 @@
 
             <div class="chart-box">
               <div class="chart-header">
-                <span class="chart-title">Monthly Trend for Total Orders</span>
+                <span class="chart-title">Orders by month</span>
                 <span class="chart-badge">Jan - Dec Trend</span>
               </div>
               <div class="chart-body">
@@ -315,19 +315,19 @@
             <div class="insight-item">
               <span class="insight-label">💰 Revenue</span>
               <p class="insight-desc" id="insightBestRev">
-                <b>The Thai Chicken Pizza</b> contributes to maximum Revenue.
+                <b>Thai Chicken</b> earned the most revenue.
               </p>
             </div>
             <div class="insight-item">
               <span class="insight-label">📦 Quantity</span>
               <p class="insight-desc" id="insightBestQty">
-                <b>The Classic Deluxe Pizza</b> contributes to maximum Total Quantities.
+                <b>Classic Deluxe</b> sold the most units.
               </p>
             </div>
             <div class="insight-item">
               <span class="insight-label">🛒 Total Orders</span>
               <p class="insight-desc" id="insightBestOrd">
-                <b>The Classic Deluxe Pizza</b> contributes to maximum Total Orders.
+                <b>Classic Deluxe</b> appeared in the most orders.
               </p>
             </div>
           </div>
@@ -337,19 +337,19 @@
             <div class="insight-item">
               <span class="insight-label">📉 Revenue</span>
               <p class="insight-desc" id="insightWorstRev">
-                <b>The Brie Carre Pizza</b> contributes to minimum Revenue.
+                <b>Brie Carre</b> earned the least revenue.
               </p>
             </div>
             <div class="insight-item">
               <span class="insight-label">📉 Quantity</span>
               <p class="insight-desc" id="insightWorstQty">
-                <b>The Brie Carre Pizza</b> contributes to minimum Total Quantities.
+                <b>Brie Carre</b> sold the fewest units.
               </p>
             </div>
             <div class="insight-item">
               <span class="insight-label">📉 Total Orders</span>
               <p class="insight-desc" id="insightWorstOrd">
-                <b>The Brie Carre Pizza</b> contributes to minimum Total Orders.
+                <b>Brie Carre</b> appeared in the fewest orders.
               </p>
             </div>
           </div>
@@ -433,7 +433,7 @@
     <section id="tabView-explorer" class="tab-view-section" style="display: none;">
       <div class="explorer-card">
         <div class="explorer-toolbar">
-          <input type="text" id="tableSearchInput" class="search-input" placeholder="🔍 Search pizza by name, category, ingredients...">
+          <input type="text" id="tableSearchInput" class="search-input" placeholder="Search by pizza, category, or ingredient">
           <div style="display: flex; align-items: center; gap: 10px;">
             <span id="tableCountDisplay" style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">32 Pizzas</span>
             <button id="exportCsvBtn" class="action-btn" style="background: #107C41; border-color: #107C41;">
