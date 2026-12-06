@@ -1,9 +1,8 @@
 /**
- * Interactive Power BI Pizza Sales Dashboard Engine
+ * Pizza sales filters, charts, and table
  * Powered by Chart.js & Vanilla JS
  */
 
-// State Management
 const state = {
   currentTab: 'home',
   filters: {
@@ -17,7 +16,6 @@ const state = {
   charts: {}
 };
 
-// Initialize Application
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   initDateBounds();
@@ -92,7 +90,6 @@ function checkUrlParams() {
   }
 }
 
-// Event Listeners setup
 function setupEventListeners() {
   // Navigation tabs
   document.querySelectorAll('.nav-tab-btn').forEach(btn => {
@@ -193,7 +190,6 @@ function setupEventListeners() {
     });
   }
 
-  // Search input in Data Explorer
   const tableSearch = document.getElementById('tableSearchInput');
   if (tableSearch) {
     tableSearch.addEventListener('input', (e) => {
@@ -230,7 +226,6 @@ function resetAllFilters() {
   renderDashboard();
 }
 
-// Tab Switching
 function switchTab(tabName) {
   state.currentTab = tabName;
   document.querySelectorAll('.nav-tab-btn').forEach(btn => {
